@@ -36,14 +36,3 @@ function updateUI(strength) {
     progressBar.style.width = level.width;
     progressBar.style.background = level.color;
 }
-
-// Light/Dark toggle
-const modeToggle = document.getElementById('mode-toggle');
-modeToggle.addEventListener('click', () => {
-    document.body.classList.toggle('light-mode');
-    if(document.body.classList.contains('light-mode')){
-        modeToggle.textContent = "🌙 Dark Mode";
-    } else {
-        modeToggle.textContent = "🌞 Light Mode";
-    }
-});
